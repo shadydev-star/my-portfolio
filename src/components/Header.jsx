@@ -2,6 +2,7 @@ import React from 'react';
 import { FaMoon, FaSun, FaGithub, FaLinkedin, FaEnvelope } from 'react-icons/fa';
 import './../styles/App.css'
 
+
 const Header = ({ darkMode, toggleDarkMode }) => {
   return (
     <header className="header">

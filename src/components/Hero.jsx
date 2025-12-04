@@ -6,6 +6,8 @@ import { fadeInUp, slideInLeft, slideInRight, bounceIn } from '../utils/animatio
 // Import your profile picture
 import profilePic from '../assets/anime-me.png';
 
+
+
 const Hero = () => {
   const textVariants = {
     hidden: { opacity: 0, y: 30 },

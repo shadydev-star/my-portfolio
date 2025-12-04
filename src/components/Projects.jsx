@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { FaGithub, FaExternalLinkAlt } from 'react-icons/fa';
 import { staggerContainer, fadeInUp } from '../utils/animations';
+import './../styles/App.css'
 
 const Projects = () => {
   const [filter, setFilter] = useState('all');

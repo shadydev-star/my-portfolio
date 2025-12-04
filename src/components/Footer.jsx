@@ -1,6 +1,7 @@
 import React from 'react';
 import { FaHeart, FaGithub, FaLinkedin, FaTwitter } from 'react-icons/fa';
-import './../styles/App.css'
+
+import '../App.css'
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
